@@ -1,5 +1,4 @@
-import React, { useEffect } from 'react'
-import { useState } from 'react'
+import React, { useEffect,useState } from 'react'
 import { Link } from 'react-router-dom'
 import axios from 'axios'
 
@@ -16,7 +15,7 @@ import axios from 'axios'
         axios.delete('http://localhost:3000/delete/'+id)
         .then(res=> {
         console.log(res)
-        window.location.reload()
+        window.location.reload() 
        })
        .catch(err=> console.log(err)
     )

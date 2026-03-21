@@ -11,7 +11,7 @@ app.use(express.json())
 
 mongoose.connect("mongodb://127.0.0.1:27017/cruddatabase")
 .then(()=> console.log("MongoDB Connected"))
-.catch(err=> console.log(err))
+.catch(err=> console.log(err)) 
 
 app.get('/', (req,res)=>{
     userModel.find({})
